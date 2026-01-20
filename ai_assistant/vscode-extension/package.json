@@ -1,0 +1,77 @@
+{
+  "name": "libero-fpga-expert",
+  "displayName": "Libero FPGA Expert",
+  "description": "Libero SoC FPGA design assistant with RAG system",
+  "version": "1.0.0",
+  "publisher": "libero-fpga",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "AI",
+    "Education",
+    "Programming Languages"
+  ],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "chatParticipants": [
+      {
+        "id": "libero-fpga-expert.chat",
+        "name": "libero",
+        "description": "Libero SoC FPGA tasarım asistanı - AXI, GT, Mi-V, IP cores, TCL scripting",
+        "isSticky": true,
+        "commands": [
+          {
+            "name": "search",
+            "description": "Libero dökümanlarında ara"
+          },
+          {
+            "name": "code",
+            "description": "Kod örneği al (Verilog, VHDL, TCL, C)"
+          },
+          {
+            "name": "explain",
+            "description": "Kavram veya IP'yi açıkla"
+          }
+        ]
+      }
+    ],
+    "configuration": {
+      "title": "Libero FPGA Expert",
+      "properties": {
+        "liberoExpert.pythonPath": {
+          "type": "string",
+          "default": "python",
+          "description": "Python executable path"
+        },
+        "liberoExpert.ragScriptPath": {
+          "type": "string",
+          "default": "${workspaceFolder}/ai_assistant/libero_mcp_server.py",
+          "description": "RAG system script path"
+        },
+        "liberoExpert.autoStart": {
+          "type": "boolean",
+          "default": true,
+          "description": "Auto-start RAG server on activation"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "eslint src --ext ts",
+    "test": "node ./out/test/runTest.js"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "20.x",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "eslint": "^8.56.0",
+    "typescript": "^5.3.3"
+  }
+}

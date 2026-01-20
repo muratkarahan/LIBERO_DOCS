@@ -1,0 +1,11 @@
+DESIGN=VKPFSOC_H264_MM
+DESDIR=C:\Users\murat\Documents\GitHub\polarfire-soc-video-kit-reference-design\VKPFSOC_H264_MM\designer\VKPFSOC_H264_MM
+TARGET_DIR=C:\Users\murat\Documents\GitHub\polarfire-soc-video-kit-reference-design\VKPFSOC_H264_MM\designer\VKPFSOC_H264_MM
+FAM=PolarFireSoC
+DIE=PA5SOC250TS
+PACKAGE=fcg1152
+PINRPT_BY_NAME=1
+PINRPT_BY_NUMBER=1
+PINRPT_BOARDLAYOUT=1
+BANK_REPORT=1
+IOREG_REPORT=1

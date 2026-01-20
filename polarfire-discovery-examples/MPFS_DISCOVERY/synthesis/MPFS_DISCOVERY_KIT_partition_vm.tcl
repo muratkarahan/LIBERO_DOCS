@@ -1,0 +1,7 @@
+set_partition_info -name "/MPFS_DISCOVERY_KIT" -timestamp "1767639722"
+set_partition_info -name "/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT" -timestamp "1767639722"
+set_partition_info -name "/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT" -timestamp "1767639722"
+set_partition_info -name "/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT" -timestamp "1767639722"
+set_partition_info -name "/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT" -timestamp "1767639722"
+set_partition_info -name "/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT" -timestamp "1767639722"
+set_partition_info -name "/MPFS_DISCOVERY_KIT/MPFS_DISCOVERY_KIT" -timestamp "1767639722"

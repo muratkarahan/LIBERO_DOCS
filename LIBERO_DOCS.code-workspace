@@ -1,0 +1,68 @@
+{
+  "folders": [
+    {
+      "path": "."
+    }
+  ],
+  "settings": {
+    "liberoExpert.pythonPath": "python",
+    "liberoExpert.ragScriptPath": "${workspaceFolder}/ai_assistant/libero_mcp_server.py",
+    "liberoExpert.autoStart": true
+  },
+  "extensions": {
+    "recommendations": [
+      "github.copilot",
+      "github.copilot-chat"
+    ]
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "🚀 Libero Expert Extension",
+        "type": "extensionHost",
+        "request": "launch",
+        "args": [
+          "--extensionDevelopmentPath=${workspaceFolder}/ai_assistant/vscode-extension"
+        ],
+        "outFiles": [
+          "${workspaceFolder}/ai_assistant/vscode-extension/out/**/*.js"
+        ],
+        "preLaunchTask": "compile-extension"
+      }
+    ]
+  },
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "compile-extension",
+        "type": "shell",
+        "command": "cd ai_assistant/vscode-extension && npm run compile",
+        "problemMatcher": "$tsc",
+        "presentation": {
+          "reveal": "silent",
+          "panel": "shared"
+        }
+      },
+      {
+        "label": "🤖 Start RAG Server",
+        "type": "shell",
+        "command": "python",
+        "args": ["ai_assistant/libero_mcp_server.py"],
+        "isBackground": true,
+        "problemMatcher": {
+          "pattern": {
+            "regexp": "^(.*)$",
+            "file": 1
+          },
+          "background": {
+            "activeOnStart": true,
+            "beginsPattern": ".*starting.*",
+            "endsPattern": ".*ready.*"
+          }
+        }
+      }
+    ]
+  }
+}
